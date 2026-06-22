@@ -5,6 +5,7 @@
    core_profiler_disabled core_unix core_kernel.iobuf core_unix.sys_unix
    core_unix.time_float_unix core_unix.time_ns_unix
    core_unix.time_stamp_counter)
+ (flags (:standard -w -69))
  (preprocess
   (pps ppx_jane)))
 
