@@ -12,15 +12,15 @@ build: [
 ]
 depends: [
   "ocaml" {>= "5.5.0"}
-  "core"
-  "core_kernel"
-  "core_unix"
-  "ppx_jane"
-  "re2"
-  "shell"
-  "textutils"
-  "textutils_kernel"
-  "dune"             {>= "3.17.0"}
+  "core" {>= "v0.18~" & < "v0.19~"}
+  "core_kernel" {>= "v0.18~" & < "v0.19~"}
+  "core_unix" {>= "v0.18~" & < "v0.19~"}
+  "ppx_jane" {>= "v0.18~" & < "v0.19~"}
+  "re2" {>= "v0.18~" & < "v0.19~"}
+  "shell" {>= "v0.18~" & < "v0.19~"}
+  "textutils" {>= "v0.18~" & < "v0.19~"}
+  "textutils_kernel" {>= "v0.18~" & < "v0.19~"}
+  "dune" {>= "3.17.0"}
 ]
 available: arch != "x86_32"
 synopsis: "Profiling library"
